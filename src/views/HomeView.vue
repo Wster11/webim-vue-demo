@@ -14,13 +14,15 @@ const switchTheme = () => {
 </script>
 
 <template>
-  <header>
-    <div class="header">
-      <img class="logo" :src="Logo" alt="logo" />
-      <span class="theme" @click="switchTheme">Switch Theme: {{ theme }}</span>
-    </div>
-  </header>
   <main>
+    <header>
+      <div class="header">
+        <img class="logo" :src="Logo" alt="logo" />
+        <span class="theme" @click="switchTheme"
+          >Switch Theme: {{ theme }}</span
+        >
+      </div>
+    </header>
     <Chat :theme="theme" />
   </main>
 </template>
